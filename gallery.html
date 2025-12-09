@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+
+        body {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #c8c8cc;
+            text-align: center;
+        }
+
+        /* HEADER */
+        header {
+            background: #c8c8cc;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 45px;
+            margin: 0;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        /* NAVIGATION */
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            margin-top: 12px;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+            font-weight: 600;
+            font-size: 28px;
+        }
+
+        h1 {
+            margin: 20px 0 10px;
+            font-size: 40px;
+        }
+
+        h2 {
+            margin-top: 30px;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        /* DESKTOP GALLERY GRID */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 30px auto 40px;
+            width: 90%;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* VIDEOS */
+        video {
+            width: 70%;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        /* TABLET VIEW */
+        @media (max-width: 1199px) {
+
+            header h1 {
+                font-size: 40px;
+            }
+
+            .nav-links a {
+                font-size: 24px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                width: 95%;
+            }
+
+            video {
+                width: 85%;
+            }
+        }
+
+        /* PHONE VIEW */
+        @media (max-width: 600px) {
+
+            .nav-links {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 22px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(1, 1fr);
+            }
+
+            .gallery-grid img {
+                height: 260px;
+            }
+
+            video {
+                width: 100%;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Island Cuisine <i class="fa-solid fa-utensils"></i></h1>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="book-table.html">Reservations</a></li>
+            <li><a href="order-forms.html">Order</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h1><i class="fa-solid fa-image"></i> Gallery</h1>
+
+<div class="gallery-grid">
+    <img src="gallery1.avif" alt="Gallery Image 1">
+    <img src="gallery2.avif" alt="Gallery Image 2">
+    <img src="gallery3.avif" alt="Gallery Image 3">
+</div>
+
+<h2><i class="fa-solid fa-video"></i> Chicken Curry Video</h2>
+<video controls>
+    <source src="https://video-previews.elements.envatousercontent.com/7c6df28c-f124-4c32-879a-577589c898e3/watermarked_preview/watermarked_preview.mp4" type="video/mp4">
+</video>
+
+<h2><i class="fa-solid fa-video"></i> Cooking Video</h2>
+<video controls>
+    <source src="https://video-previews.elements.envatousercontent.com/754ca61c-3d48-441e-9b92-a3cf50c18776/watermarked_preview/watermarked_preview.mp4" type="video/mp4">
+</video>
+
+
+<section class="audio-section" style="text-align:center; padding: 20px;">
+    <h2>Background Audio</h2>
+    <audio controls>
+        <source src="audio.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+</section>
+
+</body>
+</html>

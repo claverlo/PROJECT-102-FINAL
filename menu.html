@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu</title>
+
+    <script src="https://kit.fontawesome.com/337be747ec.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="mystyle.css">
+
+    <style>
+
+        body {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+        }
+
+
+        .header-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+    
+        .menu-container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* MENU TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            background-color: #c8c8cc;
+        }
+
+        th, td {
+            background-color: #c8c8cc;
+            color: black;
+            padding: 15px;
+            border: 2px solid black;
+            font-size: 1.2rem;
+            text-align: left;
+        }
+
+        th {
+            font-size: 1.4rem;
+            font-weight: 900;
+        }
+
+        /* BLUE ORDER BUTTON */
+        .order-btn {
+            display: block;
+            width: 240px;
+            margin: 40px auto;
+            text-align: center;
+            padding: 15px 0;
+            background-color: #007BFF;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.4rem;
+            border-radius: 10px;
+        }
+
+        .order-btn:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+
+        /* DESKTOP */
+        @media (min-width: 1200px) {
+            .menu-container {
+                width: 80%;
+            }
+
+            table {
+                width: 100%;
+            }
+
+            th, td {
+                font-size: 1.4rem;
+                padding: 20px;
+            }
+
+            .order-btn {
+                width: 260px;
+                font-size: 1.5rem;
+            }
+        }
+
+        /* TABLET */
+        @media (min-width: 601px) and (max-width: 1199px) {
+            .menu-container {
+                width: 95%;
+            }
+
+            th, td {
+                font-size: 1.15rem;
+                padding: 14px;
+            }
+
+            .nav-links {
+                gap: 20px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+
+        /* PHONE */
+        @media (max-width: 600px) {
+
+            .nav-links {
+                flex-direction: column;
+                gap: 12px;
+                margin-top: 10px;
+            }
+
+            .menu-container {
+                width: 95%;
+            }
+
+            table {
+                width: 100%;
+                font-size: 0.9rem;
+            }
+
+            th, td {
+                font-size: 1rem;
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .order-btn {
+                width: 180px;
+                font-size: 1.1rem;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <h1>Our Menu <i class="fa-solid fa-utensils"></i></h1>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="book-table.html">Reservations</a></li>
+                <li><a href="order-forms.html">Order</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="menu-container">
+
+<section>
+    <table>
+        <thead>
+            <tr>
+                <th>Dish</th>
+                <th>Description</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Chicken with Curry</td>
+                <td>Delicious tender chicken cooked in a rich curry sauce.</td>
+                <td>$19.99</td>
+            </tr>
+
+            <tr>
+                <td>Kalbi Short Ribs</td>
+                <td>Korean-style marinated short ribs grilled to perfection.</td>
+                <td>$25.99</td>
+            </tr>
+
+            <tr>
+                <td>Seafood Mix</td>
+                <td>A flavorful mix of shrimp, squid, and fish cooked with spices.</td>
+                <td>$32.99</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <a href="order-forms.html" class="order-btn">ORDER HERE</a>
+
+</section>
+
+</div>
+
+</body>
+</html>
